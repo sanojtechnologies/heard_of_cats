@@ -1,12 +1,12 @@
 # Heard of Cats privacy policy
 
-Last updated 23 December 2026.
+Last updated 24 December 2026.
 
 Heard of Cats is made by Sanoj Technologies. Questions about this policy or your data: contact@sanojtechnologies.com.
 
 ## What the game stores
 
-Which rooms and daily rooms you have finished, your fewest jumps in each and whether you earned a gold bell or silver moon, how far you are in Endless, the room you last left unfinished, your settings (sound, vibration, less movement and room colours), a note that adverts are removed if you bought that, and when the last full-screen advert was shown, so the limit on adverts holds after you close the game. If your saved progress is ever damaged, a copy of the damaged record is kept beside the new one.
+Which rooms and daily rooms you have finished, your fewest jumps in each and whether you earned a gold bell or silver moon, how far you are in Endless, the room you last left unfinished, your settings (sound, music, vibration, less movement and room colours), a note that adverts are removed if you bought that, and when the last full-screen advert was shown, so the limit on adverts holds after you close the game. If your saved progress is ever damaged, a copy of the damaged record is kept beside the new one.
 
 ## Where it is stored
 
