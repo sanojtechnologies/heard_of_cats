@@ -1,6 +1,6 @@
 # Heard of Cats terms of service
 
-Last updated 24 December 2026. Published by Sanoj Technologies.
+Last updated 26 December 2026. Published by Sanoj Technologies.
 
 ## 1. Acceptance
 
@@ -24,11 +24,11 @@ The App's name, icon, rooms and artwork belong to Sanoj Technologies. Your progr
 
 ## 5. What is free, adverts, and the one purchase
 
-- **The whole game is free:** every story room, the daily room and Endless. The daily room and Endless open once you have finished six story rooms. Nothing in the game is locked behind a payment.
+- **The whole game is free:** every story room, the Tricks rooms, the daily room and Endless. Tricks, the daily room and Endless open once you have finished six story rooms. Nothing in the game is locked behind a payment.
 - **Adverts:** the App shows an occasional full-screen advert from Google AdMob. One can appear only after you have just finished a room, never during one, not until you have finished more than ten rooms, and no more than once every three minutes.
 - **Never as a penalty:** no advert is shown because you were stuck, restarted, took a jump back, or left or skipped a room.
-- **Hints:** the first hint in a room is free. A further hint in the same room is offered in exchange for an advert you choose to watch.
-- **Remove ads:** the App offers one optional, one-time purchase, "Remove ads". It removes full-screen adverts and makes every hint free for the Google account that bought it. It is not a subscription and is never charged again. Google Play handles the payment and shows the price before you confirm. Refunds follow Google Play's refund rules; if a purchase is refunded, adverts return.
+- **Hints:** every hint is free. In versions before 1.0.6, a second or later hint in a room is offered in exchange for an advert you choose to watch, unless you have bought "Remove ads".
+- **Remove ads:** the App offers one optional, one-time purchase, "Remove ads". It removes all adverts for the Google account that bought it. It is not a subscription and is never charged again. Google Play handles the payment and shows the price before you confirm. Refunds follow Google Play's refund rules; if a purchase is refunded, adverts return.
 
 ## 6. Bells, moons and progress
 
